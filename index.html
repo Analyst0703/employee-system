@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        form {
+            width: 75%;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            vertical-align: top;
+            padding: 10px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"] {
+            width: 90%;
+            padding: 6px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="radio"], input[type="checkbox"] {
+            margin-top: 8px;
+        }
+
+        input[type="submit"] {
+            display: block;
+            margin: 20px auto;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+    </style>
+
+</head>
+<body>
+
+<center><h1>Employee Data</h1></center>
+
+<form>
+
+<table>
+<tr>
+    <td>
+        <label>Employee ID:</label><br>
+        <input type="text" name="emp_id" placeholder="102">
+
+        <label>Manager ID:</label><br>
+        <input type="text" name="manager_id" placeholder="501">
+
+        <label>Emp. First Name:</label><br>
+        <input type="text" name="first_name" placeholder="Fran">
+
+        <label>Emp. Last Name:</label><br>
+        <input type="text" name="last_name" placeholder="Whitney">
+
+        <label>Department ID:</label><br>
+        <input type="text" name="dept_id" placeholder="100">
+
+        <label>Street:</label><br>
+        <input type="text" name="street" placeholder="49 East Washington Street">
+
+        <label>City:</label><br>
+        <input type="text" name="city" placeholder="Needham">
+
+        <label>State:</label><br>
+        <input type="text" name="state" placeholder="MA">
+
+        <label>Zip Code:</label><br>
+        <input type="text" name="zip" placeholder="02192">
+
+        <label>Phone:</label><br>
+        <input type="text" name="phone" placeholder="(617) 555-3985">
+
+        <label>Sex:</label><br>
+        <input type="radio" name="sex" value="male"> Male
+        <input type="radio" name="sex" value="female" checked> Female
+    </td>
+
+    <td>
+        <label>Birth Date:</label><br>
+        <input type="text" name="birth_date" placeholder="06/05/1962">
+
+        <label>Soc. Sec. No.:</label><br>
+        <input type="text" name="ssn" placeholder="017-34-9033">
+
+        <label>Salary:</label><br>
+        <input type="text" name="salary" placeholder="$45,700.00">
+
+        <label>Start Date:</label><br>
+        <input type="text" name="start_date" placeholder="02/26/1990">
+
+        <label>Termination Date:</label><br>
+        <input type="text" name="termination_date" placeholder="00/00/0000">
+
+        <label>Status:</label><br>
+        <input type="radio" name="status" checked> Active<br>
+        <input type="radio" name="status"> Terminated<br>
+        <input type="radio" name="status"> On Leave
+
+        <br><br>
+        <label>Health Insurance:</label>
+        <input type="checkbox" checked><br>
+
+        <label>Life Insurance:</label>
+        <input type="checkbox" checked><br>
+
+        <label>Day Care:</label>
+        <input type="checkbox">
+    </td>
+</tr>
+</table>
+
+<input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
